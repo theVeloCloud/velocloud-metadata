@@ -1,1 +1,1 @@
-screen -S polocloud java -jar polocloud-launcher.jar
+screen -S velocloud java -jar velocloud-launcher.jar

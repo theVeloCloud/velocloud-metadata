@@ -1,1 +1,1 @@
-java -jar polocloud-launcher.jar
+java -jar velocloud-launcher.jar

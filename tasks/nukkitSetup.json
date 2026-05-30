@@ -9,7 +9,7 @@
         "type": "PlatformFilePropertyUpdateAction",
         "key": "motd",
         "fileMode": "IF_NOT_EXISTS",
-        "value": "§b§lPolocloud §8- §7Simple and lightweight §8- §f%version%\n§8» §7GitHub§8: §f§ngithub.polocloud.de"
+        "value": "§b§lVelocloud §8- §7Simple and lightweight §8- §f%version%\n§8» §7GitHub§8: §f§ngithub.velocloud.de"
       }
     },
     {
